@@ -1,0 +1,5 @@
+/race-reports /reports/ 301
+/blog /the-paddock-edit/ 301
+/blog/* /the-paddock-edit/ 301
+/the-karting-guide / 301
+/author/* / 301
